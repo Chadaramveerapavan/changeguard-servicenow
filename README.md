@@ -46,6 +46,9 @@ A change on `CG-DB01` (Production Linux server) that two applications depend on,
 **Safe failure** (wrong key: the change still saves, a fallback text is shown and the error is logged)
 ![Failure log](screenshots/05-failure-log.png)
 
+**Protected field** (read-only in the dictionary, so forms, lists and the Table API cannot change it)
+![Read-only dictionary entry](screenshots/06-dictionary-read-only.png)
+
 ## Why "governed" AI
 
 | Control | How it is done |
