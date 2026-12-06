@@ -96,7 +96,7 @@ User saves Change Request
 
 ## Testing
 
-See `docs/test-results.md`. The three risk levels, the safe failure (wrong key), the cleared explanation and the field protection were tested live on the PDI.
+See `docs/test-results.md`. The three risk levels, the safe failure (wrong key), the cleared explanation, the field protection and the outdated-answer check (tested with a 10 second delay) were all tested live on the PDI.
 
 ## Known limits
 
