@@ -14,7 +14,7 @@ All tests were run on a Personal Developer Instance with test CIs (a Linux serve
 | 8 | Real key restored | AI explanation generated | Pass |
 | 9 | Dictionary read-only vs Table API write | Write ignored | Pass |
 | 10 | Dictionary read-only vs server-side Business Rule | Rule can still write | Pass |
-| 11 | CI or backout plan edited while the AI is working | Old answer skipped, new run saves the correct one | Pass (by design, race check in `saveExplanation`) |
+| 11 | CI or backout plan edited while the AI is working | Old answer skipped, new run saves the correct one | Not tested live (works by design, check in `saveExplanation`) |
 
 ## Bugs found and fixed during testing
 
