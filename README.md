@@ -102,7 +102,6 @@ See `docs/test-results.md`. The three risk levels, the safe failure (wrong key),
 
 - The AI explanation appears a few seconds after the save. This is how async rules work.
 - The scoring uses three simple rules on purpose. The weights are numbers in the script and are easy to tune.
-- The outdated-answer check works by design but was not tested live.
 - The API key is a private system property. For production use, Credential storage (Connection and Credential alias) is better.
 - The native `Risk` field on the change is separate from ChangeGuard's risk.
 - This is a global-scope portfolio project, not a scoped application.
