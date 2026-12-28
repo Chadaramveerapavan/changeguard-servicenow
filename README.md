@@ -27,7 +27,7 @@ A change on `CG-DB01` (Production Linux server) that two applications depend on,
 
 - Score **70, High**
 - Reasons: CI is in Production, Impacted CIs: 2
-- AI explanation: *"The risk is High because the change affects a Production CI (CG-DB01) and there are two dependent CIs (CG-PayrollApp, CG-PayslipPortal). This could result in service disruption to payroll and payslip services..."*
+- AI explanation: *"The risk is high because the change affects a Production CI (CG-DB01) and there are two dependent CIs (CG-PayrollApp, CG-PayslipPortal)." This could result in service disruption to payroll and payslip services..."*
 
 ## Screenshots
 
@@ -43,11 +43,15 @@ A change on `CG-DB01` (Production Linux server) that two applications depend on,
 **CMDB relationships** (the blast radius)
 ![CMDB relationships](screenshots/04-cmdb-relationships.png)
 
-**Safe failure** (wrong key: the change still saves, a fallback text is shown and the error is logged)
+**Safe failure** (wrong key: the change still saves, a fallback text is shown, and the error is logged)
 ![Failure log](screenshots/05-failure-log.png)
 
-**Protected field** (read-only in the dictionary, so forms, lists and the Table API cannot change it)
+**Protected field** (read-only in the dictionary, so forms, lists, and the Table API cannot change it)
 ![Read-only dictionary entry](screenshots/06-dictionary-read-only.png)
+
+## Demo video
+
+[▶ Watch the demo](https://chadaramveerapavan.github.io/changeguard-servicenow/ChangeGuard - AI Change Risk Check in ServiceNow.mp4)
 
 ## Why "governed" AI
 
