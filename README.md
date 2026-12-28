@@ -51,8 +51,6 @@ A change on `CG-DB01` (Production Linux server) that two applications depend on,
 
 ## Demo video
 
-## Demo video
-
 [▶ Watch the ChangeGuard demo](https://chadaramveerapavan.github.io/changeguard-servicenow/changeguard-demo.mp4)
 
 ## Why "governed" AI
